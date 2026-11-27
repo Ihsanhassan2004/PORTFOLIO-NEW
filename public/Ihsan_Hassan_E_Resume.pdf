@@ -1,0 +1,101 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6730 >>
+stream
+BT /F2 21 Tf 0.06 0.08 0.14 rg 50 790 Td (IHSAN HASSAN E) Tj ET
+BT /F2 10.5 Tf 0.25 0.28 0.36 rg 50 773 Td (Python Developer | Full Stack Developer | AI/ML & Data Analytics Enthusiast) Tj ET
+BT /F1 9 Tf 0.35 0.38 0.45 rg 50 759 Td (Kerala, India  |  +91 9072165133  |  Ihsanhasaan22@gmail.com) Tj ET
+BT /F1 9 Tf 0.35 0.38 0.45 rg 50 747 Td (GitHub: github.com/Ihsanhassan2004  |  LinkedIn: linkedin.com/in/ihsan-hasaan-e-57267a250) Tj ET
+1 w 0.85 0.87 0.92 RG 50 741 m 545 741 l S
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 727 Td (PROFILE SUMMARY) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 722 m 545 722 l S
+BT /F1 9.3 Tf 0.2 0.22 0.28 rg 50 709 Td (MCA student at KMCT College of Engineering with a B.Sc. in Computer Science and strong) Tj ET
+BT /F1 9.3 Tf 0.2 0.22 0.28 rg 50 696.2 Td (interest in software development, artificial intelligence, machine learning, and data) Tj ET
+BT /F1 9.3 Tf 0.2 0.22 0.28 rg 50 683.4000000000001 Td (analytics. Experienced in building responsive web applications and AI-powered RESTful) Tj ET
+BT /F1 9.3 Tf 0.2 0.22 0.28 rg 50 670.6000000000001 Td (solutions with Python, Flask, React, Angular, and SQL.) Tj ET
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 643.8000000000002 Td (EDUCATION) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 638.8000000000002 m 545 638.8000000000002 l S
+BT /F2 10 Tf 0.08 0.1 0.16 rg 50 625.8000000000002 Td (Master of Computer Applications \(MCA\)) Tj ET
+BT /F2 9 Tf 0.35 0.38 0.45 rg 473 625.8000000000002 Td (2025 - Present) Tj ET
+BT /F1 9.2 Tf 0.3 0.33 0.4 rg 50 613.8000000000002 Td (KMCT College of Engineering, Kallanthode, Kerala) Tj ET
+BT /F2 10 Tf 0.08 0.1 0.16 rg 50 598.8000000000002 Td (Bachelor of Science in Computer Science) Tj ET
+BT /F2 9 Tf 0.35 0.38 0.45 rg 487 598.8000000000002 Td (2022 - 2025) Tj ET
+BT /F1 9.2 Tf 0.3 0.33 0.4 rg 50 586.8000000000002 Td (SAFI Institute of Advanced Study \(SIAS\), Vazhayur, Kerala) Tj ET
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 566.8000000000002 Td (EXPERIENCE) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 561.8000000000002 m 545 561.8000000000002 l S
+BT /F2 10 Tf 0.08 0.1 0.16 rg 50 548.8000000000002 Td (Full Stack Developer Intern - NeST Digital Academy) Tj ET
+BT /F2 9 Tf 0.35 0.38 0.45 rg 450 548.8000000000002 Td (Oct 2024 - Nov 2024) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 535.8000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 535.8000000000002 Td (Developed responsive web interfaces using Angular and TypeScript.) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 523.3000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 523.3000000000002 Td (Implemented Angular components, routing, services, and data binding.) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 510.8000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 510.8000000000002 Td (Integrated frontend applications with REST APIs and database services.) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 498.3000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 498.3000000000002 Td (Used Git for version control and team collaboration.) Tj ET
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 471.8000000000002 Td (PROJECTS) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 466.8000000000002 m 545 466.8000000000002 l S
+BT /F2 10 Tf 0.08 0.1 0.16 rg 50 453.8000000000002 Td (AI Travel Planner  |  React.js, Tailwind CSS, Python, Flask, REST APIs, Database) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 441.3000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 441.3000000000002 Td (AI-powered personalized tourism recommendation platform generating travel plans based on) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 428.8000000000002 Td (budget, interests, travelers, and duration.) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 416.3000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 416.3000000000002 Td (Implemented destination recommendations, budget itinerary generation, transportation) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 403.8000000000002 Td (planning, travel cost estimation, hotel/restaurant recommendations, and Flask REST API) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 391.3000000000002 Td (integration.) Tj ET
+BT /F2 10 Tf 0.08 0.1 0.16 rg 50 375.8000000000002 Td (MUTE - Anti-Energy Drink E-Commerce Website  |  HTML, CSS, JavaScript, Responsive Design) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 363.3000000000002 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 363.3000000000002 Td (Developed a modern, responsive e-commerce website for MUTE featuring product pages, user) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 350.8000000000002 Td (authentication, shopping functionality, and smooth product browsing.) Tj ET
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 324.3000000000002 Td (TECHNICAL SKILLS) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 319.3000000000002 m 545 319.3000000000002 l S
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 306.3000000000002 Td (Languages: Python, Java, C, SQL, JavaScript, TypeScript, HTML5, CSS3) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 294.70000000000016 Td (Frameworks & Libraries: React.js, Angular, Flask, Tailwind CSS, REST APIs, Pandas, NumPy,) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 282.10000000000014 Td (Matplotlib, Seaborn) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 270.5000000000001 Td (Databases: MySQL, SQLite, Database Design, DBMS) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 258.9000000000001 Td (AI & Data Analytics: Data Analysis, Data Cleaning, Preprocessing, Visualization, Statistics,) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 246.3000000000001 Td (ML, Classification, Recommendation Systems, Generative AI) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 234.7000000000001 Td (BI & Developer Tools: Power BI, Tableau, Microsoft Excel, Git, GitHub, VS Code, Jupyter) Tj ET
+BT /F1 9.1 Tf 0.2 0.22 0.28 rg 50 222.1000000000001 Td (Notebook, PyCharm) Tj ET
+BT /F2 10.5 Tf 0.42 0.28 0.88 rg 50 196.5000000000001 Td (CERTIFICATIONS) Tj ET
+0.8 w 0.42 0.28 0.88 RG 50 191.5000000000001 m 545 191.5000000000001 l S
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 178.5000000000001 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 178.5000000000001 Td (Full Stack Development using MERN - ICT Academy of Kerala & KMCT College of Engineering) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 166.0000000000001 Td (\(Feb 2026\)) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 153.5000000000001 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 153.5000000000001 Td (Cloud Computing - NPTEL Elite Certification, IIT Kharagpur via SWAYAM \(Jan-Apr 2026\)) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 141.0000000000001 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 141.0000000000001 Td (Google Data Analytics Professional Certificate \(June 2025\)) Tj ET
+BT /F2 9.3 Tf 0.42 0.28 0.88 rg 58 128.5000000000001 Td (-) Tj ET
+BT /F1 9.3 Tf 0.18 0.2 0.25 rg 68 128.5000000000001 Td (What is Cybersecurity? - IBM SkillsBuild \(January 2025\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7178
+%%EOF
